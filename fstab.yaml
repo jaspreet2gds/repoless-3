@@ -1,6 +1,0 @@
-mountpoints:
-  /:
-    url: "https://author-p153424-e1601690.adobeaemcloud.com/bin/franklin.delivery/jaspreet2gds/repoless-3/main"
-    type: "markup"
-    suffix: ".html"
-  
